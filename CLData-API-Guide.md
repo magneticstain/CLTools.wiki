@@ -1,0 +1,2 @@
+# Introduction
+CLData includes a REST API that can be used by users for programmatic purposes. This API is also used by the CLWeb front-end, and will return the same results. This document will provide an overview and usage guidelines for the CLData API to help you better utilize this data in your scripts and applications.
