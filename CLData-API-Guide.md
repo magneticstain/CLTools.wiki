@@ -25,7 +25,7 @@ The following parameters can be used when making API requests.
 ##### Get Average Listing Price
 **Request**
 
-`/CLTools/CLData/api/v1/calc/?m=avg&f=price`
+`GET /CLTools/CLData/api/v1/calc/?m=avg&f=price`
 
 **Response**
 
@@ -36,7 +36,7 @@ The following parameters can be used when making API requests.
 ##### Get Highest Listing Price
 **Request**
 
-`/CLTools/CLData/api/v1/calc/?m=max&f=price`
+`GET /CLTools/CLData/api/v1/calc/?m=max&f=price`
 
 **Response**
 
@@ -47,7 +47,7 @@ The following parameters can be used when making API requests.
 ##### Most Popular Location
 **Request**
 
-`/CLTools/CLData/api/v1/calc/?m=count&f=location&o=desc&l=1`
+`GET /CLTools/CLData/api/v1/calc/?m=count&f=location&o=desc&l=1`
 
 **Response**
 
