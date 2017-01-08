@@ -23,40 +23,57 @@ The following parameters can be used when making API requests.
 
 #### Example Queries
 ##### Get Average Listing Price
-**Request**
+###### Request
 
 ```http
 GET /CLTools/CLData/api/v1/calc/?m=avg&f=price
 ```
 
-**Response**
+###### Response
 
 ```json
 {"success":true,"result":[["1314.3163"]]}
 ```
 
 ##### Get Highest Listing Price
-**Request**
+###### Request
 
 ```http
 GET /CLTools/CLData/api/v1/calc/?m=max&f=price
 ```
 
-**Response**
+###### Response
 
 ```json
 {"success":true,"result":[["1500"]]}
 ```
 
 ##### Most Popular Location
-**Request**
+###### Request
 
 ```http
 GET /CLTools/CLData/api/v1/calc/?m=count&f=location&o=desc&l=1
 ```
 
-**Response**
+###### Response
 
 ```json
 {"success":true,"result":[["Brighton","120"]]}
 ```
+
+### Data
+
+#### Base URL
+
+#### Parameters
+
+#### Example Queries
+
+
+### Metrics
+
+#### Base URL
+
+#### Parameters
+
+#### Example Queries
