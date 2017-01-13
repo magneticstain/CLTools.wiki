@@ -75,7 +75,7 @@ The API uses the following base URL for access:
 |**listing ID**|`lid`|The listing_id of the listing that should be targeted|Any int 0 <|
 |**field**|`f`|Listing field to return|`listing_id`, `post_date`, `url`, `location`, `price`, `name`, `geotag`|
 |**field to order results by**|`o`|Field used for sorting listings|`listing_id`, `post_date`, `location`, `price`|
-|**result order**|`o`|Results will be listed by `field` in **this** order|`ASC`,`DESC`|
+|**result order**|`s`|Results will be listed by `field` in **this** order|`ASC`,`DESC`|
 |**max number of results**|`l`|The maximum number of results to list|Any int 0 <|
 
 #### Query Format
@@ -97,6 +97,19 @@ GET /CLTools/CLData/api/v1/data/all/
 
 ```json
 {"success":true,"data":[{"listing_id":"5779143482","post_date":"2016-09-12 22:02","url":"http:\/\/boston.craigslist.org\/nwb\/nfb\/5779143482.html","location":"Lowell","price":"1475","name":"LOFT in Lowell, High Ceilings, Walk to T! HEAT\/HW INCLUDED! NO FEE!","geotag":"None"},{"listing_id":"5765625460",.......
+```
+
+##### Get Price of Listing 5765625460
+###### Request
+
+```http
+GET /CLTools/CLData/api/v1/data/5765625460/?f=price
+```
+
+###### Response
+
+```json
+{"success":true,"data":{"listing_id":"5765625460","price":"700"}}
 ```
 
 #### Get Most Recent Listing
