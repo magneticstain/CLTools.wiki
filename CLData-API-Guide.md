@@ -133,9 +133,44 @@ GET /CLTools/CLData/api/v1/data/all/?o=price&s=desc&l=1
 ```
 
 ### Metrics
+The Metrics API allows a user to gather various metrics on listings.
 
 #### Base URL
+The API uses the following base URL for access:
+
+`/CLTools/CLData/api/v1/metrics/`
 
 #### Parameters
+|Parameter Name|Variable|Purpose|Available Values|
+|:------------:|:-----------:|:------|:---------------|
+|**field**|`f`|Listing field to run metrics on|`location`, `price`|
+|**timespan**|`t`|Timespan to breakdown metrics by|`daily`, `monthly`, `yearly`|
+|**operation**|`o`|Operation to perform on listing data|`COUNT`, `AVG`|
 
 #### Example Queries
+
+##### Get Number of Listings Scraped by Month
+###### Request
+
+```http
+GET /CLTools/CLData/api/v1/metrics/?t=monthly&o=count
+```
+
+###### Response
+
+```json
+{"success":true,"result":[["2016-09","107"],["2016-10","384"],["2016-11","429"]]}
+```
+
+##### Get Daily Average Price
+###### Request
+
+```http
+GET /CLTools/CLData/api/v1/metrics/?f=price&t=daily&o=avg
+```
+
+###### Response
+
+```json
+{"success":true,"result":[["2016-09-12","1352.5385"],["2016-09-13","1287.1124"],["2016-09-20","1237.4000"],["2016-10-12","1478.0000",.....
+```
