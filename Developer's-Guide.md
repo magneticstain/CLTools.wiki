@@ -1,2 +1,1 @@
-# Introduction
-This guide will provide an overview for developers wishing to use or contribute to CLTools. Everything ranging from code formatting to filing bugs to reporting security issues, this doc is the guide on how to do it.
+# IN PROGRESS
